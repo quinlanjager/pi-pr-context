@@ -1,0 +1,19 @@
+{
+  "name": "@quinlanjager/pi-pr-context",
+  "version": "0.1.0",
+  "description": "Pi extension that exposes the current GitHub pull request in compact UI status and prompt context",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "files": [
+    "extensions",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/pr-context.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  }
+}
